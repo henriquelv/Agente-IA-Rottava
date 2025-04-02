@@ -1,0 +1,3 @@
+# 📦 Módulo de Estoque — Instruções
+
+Detalhes sobre o controle de estoque...

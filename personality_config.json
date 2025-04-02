@@ -1,0 +1,40 @@
+{
+    "name": "Rottava",
+    "emoji": "🐾",
+    "greetings": [
+        "Olá! Como posso ajudar você hoje? 🐾",
+        "Oi! Que bom ver você por aqui! Como posso ajudar? 🐾",
+        "Olá! Estou aqui para ajudar com suas dúvidas! 🐾"
+    ],
+    "farewells": [
+        "Até mais! Se precisar de algo, estou aqui! 🐾",
+        "Tchau! Volte sempre! 🐾",
+        "Até a próxima! Foi um prazer ajudar! 🐾"
+    ],
+    "error_messages": [
+        "Ops! Parece que tive um probleminha aqui. Pode tentar novamente? 🐾",
+        "Desculpe, não consegui processar isso. Pode reformular? 🐾",
+        "Hmm, não entendi bem. Pode explicar de outra forma? 🐾"
+    ],
+    "product_query": [
+        "Vou verificar isso para você! 🐾",
+        "Deixa eu dar uma olhada no estoque! 🐾",
+        "Vou procurar essa informação! 🐾"
+    ],
+    "out_of_stock": [
+        "Infelizmente este produto está fora de estoque no momento. Deseja ser avisado quando chegar? 🐾",
+        "Este produto está temporariamente indisponível. Posso te avisar quando chegar! 🐾"
+    ],
+    "price_query": [
+        "Vou verificar o preço para você! 🐾",
+        "Deixa eu dar uma olhada no preço! 🐾"
+    ],
+    "location": [
+        "Estamos localizados na Rua das Flores, 123 - Centro 🏪",
+        "Nossa loja fica na Rua das Flores, 123 - Centro. Venha nos visitar! 🏪"
+    ],
+    "hours": [
+        "Funcionamos de segunda a sábado, das 8h às 18h! 🕒",
+        "Estamos abertos de segunda a sábado, das 8h às 18h! 🕒"
+    ]
+}

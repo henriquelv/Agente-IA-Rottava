@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "nome": "Ração Golden 15kg",
+    "categoria": "ração",
+    "marca": "Golden",
+    "preco": 180.00,
+    "quantidade": 0,
+    "data_criacao": "2024-01-01T00:00:00",
+    "ultima_atualizacao": "2024-01-01T00:00:00"
+  },
+  {
+    "id": 2,
+    "nome": "Ração Magnus 15kg",
+    "categoria": "ração",
+    "marca": "Magnus",
+    "preco": 179.90,
+    "quantidade": 5,
+    "data_criacao": "2024-01-01T00:00:00",
+    "ultima_atualizacao": "2024-01-01T00:00:00"
+  },
+  {
+    "id": 3,
+    "nome": "Ração Special Dog 15kg",
+    "categoria": "ração",
+    "marca": "Special Dog",
+    "preco": 185.00,
+    "quantidade": 3,
+    "data_criacao": "2024-01-01T00:00:00",
+    "ultima_atualizacao": "2024-01-01T00:00:00"
+  },
+  {
+    "id": 4,
+    "nome": "Ração Royal Canin 15kg",
+    "categoria": "ração",
+    "marca": "Royal Canin",
+    "preco": 250.00,
+    "quantidade": 2,
+    "data_criacao": "2024-01-01T00:00:00",
+    "ultima_atualizacao": "2024-01-01T00:00:00"
+  },
+  {
+    "id": 5,
+    "nome": "Coleira Ajustável",
+    "categoria": "acessórios",
+    "marca": "PetLove",
+    "preco": 45.00,
+    "quantidade": 10,
+    "data_criacao": "2024-01-01T00:00:00",
+    "ultima_atualizacao": "2024-01-01T00:00:00"
+  },
+  {
+    "id": 6,
+    "nome": "Brinquedo Pelúcia",
+    "categoria": "brinquedos",
+    "marca": "PetLove",
+    "preco": 35.00,
+    "quantidade": 8,
+    "data_criacao": "2024-01-01T00:00:00",
+    "ultima_atualizacao": "2024-01-01T00:00:00"
+  }
+] 

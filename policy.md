@@ -1,0 +1,3 @@
+# Política de Privacidade
+
+Detalhes sobre como os dados dos clientes são tratados...

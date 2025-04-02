@@ -1,0 +1,3 @@
+# Configuração do .env
+
+Instruções para preencher as variáveis de ambiente...
