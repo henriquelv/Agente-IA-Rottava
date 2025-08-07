@@ -2,7 +2,7 @@ import unittest
 import json
 import os
 from datetime import datetime
-from common.pedidos import GerenciadorPedidos, registrar_rascunho, get_mensagem_confirmacao
+from pedidos import GerenciadorPedidos, registrar_rascunho, get_mensagem_confirmacao
 
 class TestGerenciadorPedidos(unittest.TestCase):
     def setUp(self):

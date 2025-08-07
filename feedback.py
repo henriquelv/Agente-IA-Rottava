@@ -1,9 +1,15 @@
 import os
 import sqlite3
 from datetime import datetime, timedelta
-from loguru import logger
-from common.utils import responder_mensagem
-from common.integracoes_google import registrar_interacao
+
+try:
+    from loguru import logger
+except Exception:  # pragma: no cover - logger opcional
+    import logging
+    logger = logging.getLogger(__name__)
+
+from utils import responder_mensagem
+from integracoes_google import registrar_interacao
 
 def buscar_clientes_para_feedback():
     """Busca clientes que ainda não deram feedback."""

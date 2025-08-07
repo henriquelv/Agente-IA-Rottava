@@ -2,8 +2,17 @@ import os
 import logging
 from datetime import datetime
 from typing import Optional
-import requests
-from dotenv import load_dotenv
+
+try:
+    import requests
+except Exception:  # pragma: no cover - dependencia opcional
+    requests = None
+
+try:
+    from dotenv import load_dotenv
+except Exception:  # pragma: no cover - fallback
+    def load_dotenv(*args, **kwargs):
+        return False
 
 # Carrega variáveis de ambiente
 load_dotenv()
@@ -28,8 +37,8 @@ class Notificador:
         Returns:
             bool: True se a notificação foi enviada com sucesso
         """
-        if not self.enabled:
-            logger.warning("Webhook URL não configurada. Notificações desabilitadas.")
+        if not self.enabled or requests is None:
+            logger.warning("Webhook URL não configurada ou biblioteca requests ausente. Notificações desabilitadas.")
             return False
             
         try:
