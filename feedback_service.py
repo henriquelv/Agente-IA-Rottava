@@ -1,9 +1,20 @@
 import sqlite3
 from datetime import datetime, timedelta
 from typing import Optional, Dict
-from loguru import logger
-from whatsapp_bot.service import enviar_mensagem
-from common.integracoes_google import google_sheets
+
+try:
+    from loguru import logger
+except Exception:  # pragma: no cover
+    import logging
+    logger = logging.getLogger(__name__)
+
+try:
+    from whatsapp_bot.service import enviar_mensagem
+except Exception:  # pragma: no cover - dependência opcional
+    def enviar_mensagem(*args, **kwargs):
+        return False
+
+from integracoes_google import google_sheets
 
 def criar_banco_feedback() -> None:
     """Cria o banco de dados de feedback se não existir."""
@@ -191,3 +202,4 @@ def processar_resposta_feedback(numero_cliente: str, mensagem: str) -> bool:
     except Exception as e:
         logger.error(f"Erro ao processar resposta de feedback: {e}")
         return False
+

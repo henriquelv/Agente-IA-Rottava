@@ -3,7 +3,7 @@ import os
 from datetime import datetime
 import logging
 import re
-from common.notificacoes import notificar_novo_pedido
+from notificacoes import notificar_novo_pedido
 
 # Configuração de logging
 logging.basicConfig(level=logging.INFO)
@@ -54,16 +54,21 @@ class GerenciadorPedidos:
             ValidacaoErro: Se o número for inválido
         """
         # Remove caracteres não numéricos
-        numero = re.sub(r'\D', '', numero)
-        
-        # Verifica se tem 10-11 dígitos (com ou sem DDI)
-        if not (10 <= len(numero) <= 11):
+        numero = re.sub(r"\D", "", numero)
+
+        # Verifica comprimento considerando DDI opcional
+        if numero.startswith("55"):
+            local_len = len(numero) - 2
+        else:
+            local_len = len(numero)
+
+        if not (10 <= local_len <= 11):
             raise ValidacaoErro("Número de telefone inválido")
-            
+
         # Adiciona DDI se não tiver
-        if len(numero) == 10:
+        if not numero.startswith("55"):
             numero = "55" + numero
-            
+
         return numero
         
     def _validar_produto(self, produto: str) -> str:

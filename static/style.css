@@ -1,0 +1,43 @@
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+.navbar-brand,
+.nav-link {
+    transition: transform 0.3s, color 0.3s;
+}
+
+.navbar-brand:hover,
+.nav-link:hover {
+    transform: translateY(-2px);
+    color: #ffeeba;
+}
+
+.pedido-card {
+    transition: all 0.3s ease;
+}
+
+.pedido-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.produto-card {
+    transition: all 0.3s ease;
+}
+
+.produto-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.status-badge {
+    font-size: 0.9em;
+}
+
+.loading {
+    display: none;
+    text-align: center;
+    padding: 2rem;
+}

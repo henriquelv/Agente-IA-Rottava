@@ -1,5 +1,5 @@
 import unittest
-from common.utils import detectar_intencao_compra, extrair_quantidade
+from utils import detectar_intencao_compra, extrair_quantidade
 
 class TestUtils(unittest.TestCase):
     def test_detectar_intencao_compra(self):
